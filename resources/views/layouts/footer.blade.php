@@ -2,7 +2,7 @@
     <div class="container">
         <div class="row">
             <div class="col-md-4 mb-4">
-                <h5 class="fw-bold mb-3"><i class="bi bi-shop me-2"></i>Ecommerce</h5>
+                <h5 class="fw-bold mb-3"><i class="bi bi-shop me-2"></i>FXTools</h5>
                 <p class="text-white-50">Premium digital products for traders. Instant downloads, quality guaranteed, and regular updates.</p>
             </div>
             <div class="col-md-2 mb-4">

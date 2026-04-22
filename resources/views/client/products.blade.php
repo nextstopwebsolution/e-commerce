@@ -20,18 +20,18 @@
         <div class="col-lg-3">
             <div class="offcanvas-lg offcanvas-start" tabindex="-1" id="filterSidebar">
                 <div class="offcanvas-header d-lg-none">
-                    <h5 class="offcanvas-title">Filters</h5>
+                    <h5 class="offcanvas-title ">Filters</h5>
                     <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#filterSidebar"></button>
                 </div>
                 <div class="offcanvas-body">
                     <div class="card">
                         <div class="card-body">
-                            <h5 class="card-title mb-3">Filters</h5>
+                            <h5 class="card-title text-white mb-3">Filters</h5>
                             
                             <form id="filterForm" method="GET" action="{{ route('products.index') }}">
                                 <!-- Categories -->
                                 <div class="mb-4">
-                                    <h6 class="fw-bold mb-2">Categories</h6>
+                                    <h6 class="fw-bold mb-2 text-white">Categories</h6>
                                     @foreach($categories as $category)
                                         <div class="form-check">
                                             <input class="form-check-input" type="checkbox" name="category[]" 
@@ -46,7 +46,7 @@
 
                                 <!-- Price Range -->
                                 <div class="mb-4">
-                                    <h6 class="fw-bold mb-2">Price Range</h6>
+                                    <h6 class="fw-bold mb-2 text-white">Price Range</h6>
                                     <div class="row g-2">
                                         <div class="col-6">
                                             <input type="number" name="min_price" class="form-control" 
@@ -60,8 +60,8 @@
                                 </div>
 
                                 <!-- Rating -->
-                                <div class="mb-4">
-                                    <h6 class="fw-bold mb-2">Minimum Rating</h6>
+                                <div class="mb-4 text-white">
+                                    <h6 class="fw-bold mb-2 text-white">Minimum Rating</h6>
                                     @foreach([4.5, 4.0, 3.5, 3.0] as $rating)
                                         <div class="form-check">
                                             <input class="form-check-input" type="radio" name="min_rating" 
@@ -75,7 +75,7 @@
                                 </div>
 
                                 <button type="submit" class="btn btn-gradient w-100">Apply Filters</button>
-                                <a href="{{ route('products.index') }}" class="btn btn-outline-secondary w-100 mt-2">Clear All</a>
+                                <a href="{{ route('products.index') }}" class="btn btn-outline-secondary w-100 mt-2 text-white">Clear All</a>
                             </form>
                         </div>
                     </div>

@@ -5,8 +5,8 @@
 @section('content')
 <div class="container py-5">
     <div class="row justify-content-center">
-        <div class="col-md-5">
-            <div class="card shadow-sm">
+        <div class="col-md-5  ">
+            <div class="card shadow-sm bg-white">
                 <div class="card-body p-5">
                     <div class="text-center mb-4">
                         <h3 class="fw-bold">Create Account</h3>

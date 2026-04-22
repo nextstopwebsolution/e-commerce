@@ -8,9 +8,11 @@ foreach ($cart as $item) {
 
 <nav class="navbar navbar-expand-lg navbar-dark navbar-dark-custom sticky-top">
     <div class="container">
-        <a class="navbar-brand fw-bold" href="{{ route('home') }}">
-            <i class="bi bi-shop me-2"></i>Ecommerce
+        <a class="navbar-brand fw-bold " href="{{ route('home') }}">
+            <i class="bi bi-currency-bitcoin me-2  "></i>FXTools
+            
         </a>
+        
         
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
             <span class="navbar-toggler-icon"></span>

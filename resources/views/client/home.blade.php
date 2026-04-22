@@ -4,16 +4,20 @@
 
 @section('content')
 <!-- Hero Section -->
-<section class="hero-section">
+
+<section class="hero-section position-relative d-flex align-items-center py-5">
+    <div class="hero-overlay"></div>
+    
     <div class="container text-center">
+         
         <div class="row justify-content-center">
             <div class="col-lg-8">
-                <span class="badge bg-white text-primary mb-3 px-3 py-2">
-                    <i class="bi bi-stars me-1"></i>New products added weekly
+                <span class="badge  text-black  mb-3 px-3 py-2">
+                    <i class="bi bi-stars  me-1"></i>New products added weekly
                 </span>
-                <h1 class="display-3 fw-bold mb-4">Premium Digital Products for Traders</h1>
-                <p class="lead mb-4 opacity-75">While trading, experience plays a crucial role, but it's also essential to have access to tools that help you analyze markets and support your decision-making process.</p>
-                <a href="{{ route('products.index') }}" class="btn btn-light btn-lg px-4">
+                <h1 class="text1 display-3 fw-bold text-white mb-4">Premium Digital Products for Traders</h1>
+                <p class="lead mb-4 text-white ">While trading, experience plays a crucial role, but it's also essential to have access to tools that help you analyze markets and support your decision-making process.</p>
+                <a href="{{ route('products.index') }}" class="btn btn-gradient btn-lg opacity-75 px-4">
                     Explore Products <i class="bi bi-arrow-right ms-2"></i>
                 </a>
                 
@@ -40,9 +44,9 @@
 <section class="py-5">
     <div class="container">
         <div class="d-flex justify-content-between align-items-center mb-4">
-            <div>
-                <h2 class="fw-bold">Featured & Best Sellers</h2>
-                <p class="text-muted">From your store catalog</p>
+            <div class="text2">
+                <h2 class="fw-bold ">Featured & Best Sellers</h2>
+                <p class="text2">From your store catalog</p>
             </div>
             <a href="{{ route('products.index') }}" class="btn btn-outline-primary">
                 View All <i class="bi bi-arrow-right ms-1"></i>
@@ -95,11 +99,11 @@
 </section>
 
 <!-- Categories -->
-<section class="py-5 bg-white">
+<section class="py-5 ">
     <div class="container">
-        <div class="text-center mb-5">
+        <div class="text2 text-center mb-5">
             <h2 class="fw-bold">Browse by Category</h2>
-            <p class="text-muted">Explore our collection</p>
+            <p>Explore our collection</p>
         </div>
         
         @if($categories->isEmpty())
@@ -130,9 +134,9 @@
 <section class="py-5">
     <div class="container">
         <div class="d-flex justify-content-between align-items-center mb-4">
-            <div>
+            <div class="text2">
                 <h2 class="fw-bold">Latest Products</h2>
-                <p class="text-muted">Recently added to the catalog</p>
+                <p >Recently added to the catalog</p>
             </div>
             <a href="{{ route('products.index') }}" class="btn btn-outline-primary">
                 View All <i class="bi bi-arrow-right ms-1"></i>
@@ -177,39 +181,39 @@
 </section>
 
 <!-- Features -->
-<section class="py-5 bg-white">
+<section class="py-5 ">
     <div class="container">
         <div class="row g-4">
             <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm">
+                <div class="card h-100 border-0 ">
                     <div class="card-body text-center p-4">
                         <div class="bg-primary bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
                             <i class="bi bi-lightning-charge fs-3 text-primary"></i>
                         </div>
-                        <h5 class="fw-bold">Instant Downloads</h5>
-                        <p class="text-muted mb-0">Get your tools immediately after purchase. No waiting required.</p>
+                        <h5 class="fw-bold text-white">Instant Downloads</h5>
+                        <p class="  mb-0">Get your tools immediately after purchase. No waiting required.</p>
                     </div>
                 </div>
             </div>
             <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm">
+                <div class="card h-100 border-0 ">
                     <div class="card-body text-center p-4">
                         <div class="bg-success bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
                             <i class="bi bi-shield-check fs-3 text-success"></i>
                         </div>
-                        <h5 class="fw-bold">Quality Guaranteed</h5>
-                        <p class="text-muted mb-0">All tools are reviewed and verified by our expert team.</p>
+                        <h5 class="fw-bold text-white">Quality Guaranteed</h5>
+                        <p class=" mb-0">All tools are reviewed and verified by our expert team.</p>
                     </div>
                 </div>
             </div>
             <div class="col-md-4">
-                <div class="card h-100 border-0 shadow-sm">
+                <div class="card h-100 border-0 ">
                     <div class="card-body text-center p-4">
                         <div class="bg-info bg-opacity-10 rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
                             <i class="bi bi-arrow-repeat fs-3 text-info"></i>
                         </div>
-                        <h5 class="fw-bold">Regular Updates</h5>
-                        <p class="text-muted mb-0">Get free updates and improvements for all your purchases.</p>
+                        <h5 class="fw-bold text-white">Regular Updates</h5>
+                        <p class=" mb-0">Get free updates and improvements for all your purchases.</p>
                     </div>
                 </div>
             </div>
